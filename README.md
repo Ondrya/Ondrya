@@ -27,7 +27,7 @@
   <a href="https://t.me/dotnetondrya"><img src="https://img.shields.io/badge/DND%20channel-@dotnetondrya-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram channel DND"></a>
 </p>
 
-Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have been responsible for evolving 20+ services at Major Express as a lead developer and system architect. I design systems, write code, run architecture reviews, and document decisions. I value solutions that can be understood, measured, and run reliably.
+Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have been responsible for evolving 20+ services as a lead developer and system architect. I design systems, write code, run architecture reviews, and document decisions. I value solutions that can be understood, measured, and run reliably.
 
 ---
 
@@ -144,7 +144,7 @@ Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have be
   <a href="https://t.me/dotnetondrya"><img src="https://img.shields.io/badge/%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%20DND-@dotnetondrya-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram-канал DND"></a>
 </p>
 
-Привет! Я Андрей — Enterprise-архитектор и .NET-разработчик. С 2020 года отвечаю за развитие более 20 сервисов в «Мэйджор Экспресс» как ведущий разработчик и системный архитектор. Проектирую системы, пишу код, провожу архитектурные ревью и документирую решения. Ценю решения, которые можно понять, измерить и надёжно эксплуатировать.
+Привет! Я Андрей — Enterprise-архитектор и .NET-разработчик. С 2020 года отвечаю за развитие более 20 сервисов как ведущий разработчик и системный архитектор. Проектирую системы, пишу код, провожу архитектурные ревью и документирую решения. Ценю решения, которые можно понять, измерить и надёжно эксплуатировать.
 
 ---
 
