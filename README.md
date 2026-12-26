@@ -61,6 +61,8 @@ Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have be
 
 > **Have a task, an idea, or an unusual offer?** Message me on Telegram — [@ondrya](https://t.me/ondrya). Tell me in a couple of words what you need, and I'll get back to you with how I can help.
 
+> **A note on architecture and AI.** In an era of exponential growth in AI capabilities, we should put more emphasis on architecture and application concepts than on actual coding. Ultimately, code may become a black box for us — one that can be rewritten by requesting low-level optimization.
+
 ## 💻 Tech stack
 
 **Backend**
@@ -170,6 +172,8 @@ Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have be
 | 🚀 **Любые эксперименты** | Открыт к необычным форматам: прототипы, исследования, совместные гипотезы, обучение и то, чего ещё не придумали. |
 
 > **Есть задача, идея или необычное предложение?** Напишите в Telegram — [@ondrya](https://t.me/ondrya). Расскажите в двух словах, что нужно, а я отвечу, чем могу помочь.
+
+> **Примечание об архитектуре и AI.** В эпоху экспоненциального роста возможностей AI нам стоит делать больший упор на архитектуру и концепции приложений, чем на само написание кода. В конечном счёте код может стать для нас чёрным ящиком, который можно переписать, запросив низкоуровневую оптимизацию.
 
 ## 💻 Стек
 
