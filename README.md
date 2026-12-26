@@ -61,13 +61,6 @@ Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have be
 
 > **Have a task, an idea, or an unusual offer?** Message me on Telegram — [@ondrya](https://t.me/ondrya). Tell me in a couple of words what you need, and I'll get back to you with how I can help.
 
-## 🛠️ Selected projects
-
-- **[mdexplorer](https://github.com/Ondrya/mdexplorer)** — a VS Code extension that shows a repository as readable Markdown: working navigation, Mermaid and PlantUML in one tab. `TypeScript` · `MIT`
-- **[skills](https://github.com/Ondrya/skills)** — a collection of skills and instructions for AI agents. `Python` · `MIT`
-- **[DayDoneCountdown](https://github.com/Ondrya/DayDoneCountdown)** — a native Windows countdown timer for the workday with an activity log. `C#`
-- **[Archi](https://github.com/Ondrya/Archi)** and `architecture-*` study cases — architecture and coding practices: highload, caching, RAG, security audit.
-
 ## 💻 Tech stack
 
 **Backend**
@@ -177,13 +170,6 @@ Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have be
 | 🚀 **Любые эксперименты** | Открыт к необычным форматам: прототипы, исследования, совместные гипотезы, обучение и то, чего ещё не придумали. |
 
 > **Есть задача, идея или необычное предложение?** Напишите в Telegram — [@ondrya](https://t.me/ondrya). Расскажите в двух словах, что нужно, а я отвечу, чем могу помочь.
-
-## 🛠️ Избранные проекты
-
-- **[mdexplorer](https://github.com/Ondrya/mdexplorer)** — VS Code-расширение, которое показывает репозиторий как читаемый Markdown: рабочая навигация, Mermaid и PlantUML в одной вкладке. `TypeScript` · `MIT`
-- **[skills](https://github.com/Ondrya/skills)** — коллекция навыков и инструкций для ИИ-агентов. `Python` · `MIT`
-- **[DayDoneCountdown](https://github.com/Ondrya/DayDoneCountdown)** — нативный для Windows таймер обратного отсчёта рабочего дня с логом активности. `C#`
-- **[Archi](https://github.com/Ondrya/Archi)** и учебные кейсы `architecture-*` — архитектурные и кодовые практики: highload, кэширование, RAG, аудит безопасности.
 
 ## 💻 Стек
 
