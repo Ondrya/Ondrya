@@ -8,13 +8,19 @@
   <a href="#user-content-russian"><kbd>🇷🇺 Русский</kbd></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-en-light.svg?v=2">
-    <img src="assets/hero-en-light.svg?v=2" alt="Andrew Evsugin — Enterprise Architect &amp; .NET Developer" width="100%">
-  </picture>
-</p>
+<div align="center">
+
+<sub><b>ONDRYA · ENTERPRISE ARCHITECT · .NET</b></sub>
+
+# Andrew Evsugin
+
+**Enterprise Architect &amp; .NET Developer**
+
+*I design and build complex backend systems that hold up under load.*
+
+<sub>15 years in development &nbsp;·&nbsp; 20+ services &nbsp;·&nbsp; 6+ years in architecture</sub>
+
+</div>
 
 <p align="center">
   <a href="https://t.me/ondrya"><img src="https://img.shields.io/badge/Telegram-@ondrya-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram @ondrya"></a>
@@ -119,13 +125,19 @@ Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have be
   <a href="#user-content-russian"><kbd>🇷🇺 Русский</kbd></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-ru-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-ru-light.svg?v=2">
-    <img src="assets/hero-ru-light.svg?v=2" alt="Андрей Евсюгин — Enterprise-архитектор и .NET-разработчик" width="100%">
-  </picture>
-</p>
+<div align="center">
+
+<sub><b>ONDRYA · ENTERPRISE ARCHITECT · .NET</b></sub>
+
+# Андрей Евсюгин
+
+**Enterprise-архитектор и .NET-разработчик**
+
+*Проектирую и развиваю сложные backend-системы, которые работают.*
+
+<sub>15 лет в разработке &nbsp;·&nbsp; 20+ сервисов &nbsp;·&nbsp; 6+ лет в архитектуре</sub>
+
+</div>
 
 <p align="center">
   <a href="https://t.me/ondrya"><img src="https://img.shields.io/badge/Telegram-@ondrya-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram @ondrya"></a>
