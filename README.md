@@ -10,9 +10,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-en-light.svg">
-    <img src="assets/hero-en-light.svg" alt="Andrew Evsugin — Enterprise Architect &amp; .NET Developer" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-en-light.svg?v=2">
+    <img src="assets/hero-en-light.svg?v=2" alt="Andrew Evsugin — Enterprise Architect &amp; .NET Developer" width="100%">
   </picture>
 </p>
 
@@ -121,9 +121,9 @@ Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have be
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-ru-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-ru-light.svg">
-    <img src="assets/hero-ru-light.svg" alt="Андрей Евсюгин — Enterprise-архитектор и .NET-разработчик" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-ru-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-ru-light.svg?v=2">
+    <img src="assets/hero-ru-light.svg?v=2" alt="Андрей Евсюгин — Enterprise-архитектор и .NET-разработчик" width="100%">
   </picture>
 </p>
 
