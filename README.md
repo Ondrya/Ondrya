@@ -1,9 +1,122 @@
+<a name="english"></a>
+<br>
+<br>
+
+<p align="center">
+  <a href="#user-content-english"><kbd>🇬🇧 English</kbd></a>
+  &nbsp;&nbsp;
+  <a href="#user-content-russian"><kbd>🇷🇺 Русский</kbd></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-en-light.svg">
+    <img src="assets/hero-en-light.svg" alt="Andrew Evsugin — Enterprise Architect &amp; .NET Developer" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://t.me/ondrya"><img src="https://img.shields.io/badge/Telegram-@ondrya-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram @ondrya"></a>
+  <a href="https://t.me/dotnetondrya"><img src="https://img.shields.io/badge/DND%20channel-@dotnetondrya-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram channel DND"></a>
+</p>
+
+Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have been responsible for evolving 20+ services at Major Express as a lead developer and system architect. I design systems, write code, run architecture reviews, and document decisions. I value solutions that can be understood, measured, and run reliably.
+
+---
+
+## 🧭 How I can help
+
+- **Architecture and system evolution** — I define domain and service boundaries, design integrations, and plan a path for legacy: from a monolith to microservices, from .NET Framework to modern .NET. Decisions come with rationale: ADRs, UML, clear documentation.
+- **Backend under load** — I design and ship asynchronous services on C# and ASP.NET Core: queues, caching, concurrency, graceful degradation, and resilience.
+- **Data and integrations** — MS SQL Server and PostgreSQL, REST APIs and RabbitMQ, integration with external systems: delivery services, online cash registers, marketplaces. Reliably, without brittle hacks.
+- **Observability and engineering practices** — Observability first: metrics, monitoring, logs, service health. I set up GitLab CI/CD, Docker, and Kubernetes, and establish code reviews and tech-debt management.
+- **Mentoring and automation** — I help engineers and teams grow through reviews, mentoring, and architecture thinking. I automate routine work with AI agents and custom tools.
+
+## 💬 What we can talk about
+
+- **.NET in production** — ASP.NET Core, WPF/WinForms, migrations from .NET Framework, evolving large solutions.
+- **Architecture without dogma** — DDD, SOLID, service boundaries, architecture reviews, and choosing the right trade-offs rather than a trendy pattern.
+- **Highload** — queues, caches, degradation, fault tolerance, and observability; backed by OTUS Highload Architect (2024) and Yandex Software Architecture (2026).
+- **Data** — SQL Server and PostgreSQL: schemas, queries, performance, migrations.
+- **AI in software engineering** — agents, developer tools, automating the repetitive, VS Code extensions.
+- **Growing as an engineer** — moving into architecture, learning from real cases, and building a team.
+
+## 🤝 Where to invite me
+
+| Format | What I can offer |
+|---|---|
+| 🏢 **Job or project** | Part-time, project-based work, consulting. Remote with time overlap, Moscow region, ready for business trips. |
+| 🔍 **Architecture review and consulting** | I'll review your architecture or a contested decision, find bottlenecks, and suggest options with trade-offs. |
+| 🎓 **Mentoring and training** | One-on-one or for a team: reviews, a growth plan, preparation for architecture challenges and interviews. |
+| 🎤 **Talk, podcast, article** | .NET, architecture, highload, AI tools in engineering: meetups, podcasts, guest lectures, written pieces. |
+| 🧩 **Open source and collaboration** | Developer tools, pet projects, joint development, and exchanging ideas. |
+| 🚀 **Any experiment** | Open to unusual formats: prototypes, research, joint hypotheses, learning, and things not invented yet. |
+
+> **Have a task, an idea, or an unusual offer?** Message me on Telegram — [@ondrya](https://t.me/ondrya). Tell me in a couple of words what you need, and I'll get back to you with how I can help.
+
+## 🛠️ Selected projects
+
+- **[mdexplorer](https://github.com/Ondrya/mdexplorer)** — a VS Code extension that shows a repository as readable Markdown: working navigation, Mermaid and PlantUML in one tab. `TypeScript` · `MIT`
+- **[skills](https://github.com/Ondrya/skills)** — a collection of skills and instructions for AI agents. `Python` · `MIT`
+- **[DayDoneCountdown](https://github.com/Ondrya/DayDoneCountdown)** — a native Windows countdown timer for the workday with an activity log. `C#`
+- **[Archi](https://github.com/Ondrya/Archi)** and `architecture-*` study cases — architecture and coding practices: highload, caching, RAG, security audit.
+
+## 💻 Tech stack
+
+**Backend**
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF%2FWinForms-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Data**
+
+![MS SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Integrations and observability**
+
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-0F9D8A?style=flat-square)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+
+**DevOps**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+
+**Approaches:** DDD · SOLID · UML · Observability first
+
+## 📡 Channel and contact
+
+- **DND Telegram channel** — [@dotnetondrya](https://t.me/dotnetondrya): notes on .NET, architecture, and engineering practice.
+- **Direct message** — [@ondrya](https://t.me/ondrya): for questions, offers, or just a chat.
+
+<p align="center">
+  <a href="https://t.me/ondrya"><img src="https://img.shields.io/badge/Telegram-@ondrya-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram @ondrya"></a>
+  <a href="https://t.me/dotnetondrya"><img src="https://img.shields.io/badge/DND%20channel-@dotnetondrya-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram channel DND"></a>
+</p>
+
+<p align="center"><a href="#user-content-russian"><kbd>🇷🇺 Русский ↓</kbd></a></p>
+
+---
+
 <a name="russian"></a>
 <br>
 <br>
 
-<p align="right">
-  <a href="#user-content-russian"><b>🇷🇺 Русский</b></a> · <a href="#user-content-english">🇬🇧 English</a>
+<p align="center">
+  <a href="#user-content-english"><kbd>🇬🇧 English</kbd></a>
+  &nbsp;&nbsp;
+  <a href="#user-content-russian"><kbd>🇷🇺 Русский</kbd></a>
 </p>
 
 <p align="center">
@@ -103,117 +216,4 @@
   <a href="https://t.me/dotnetondrya"><img src="https://img.shields.io/badge/%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%20DND-@dotnetondrya-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram-канал DND"></a>
 </p>
 
----
-
-<a name="english"></a>
-<br>
-<br>
-
-<p align="right">
-  <a href="#user-content-russian">🇷🇺 Русский</a> · <a href="#user-content-english"><b>🇬🇧 English</b></a>
-</p>
-
-<details>
-<summary><b>🇬🇧 English version — click to expand</b></summary>
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-en-light.svg">
-    <img src="assets/hero-en-light.svg" alt="Andrew Evsugin — Enterprise Architect &amp; .NET Developer" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://t.me/ondrya"><img src="https://img.shields.io/badge/Telegram-@ondrya-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram @ondrya"></a>
-  <a href="https://t.me/dotnetondrya"><img src="https://img.shields.io/badge/DND%20channel-@dotnetondrya-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram channel DND"></a>
-</p>
-
-Hi! I'm Andrew, an Enterprise Architect and .NET Developer. Since 2020 I have been responsible for evolving 20+ services at Major Express as a lead developer and system architect. I design systems, write code, run architecture reviews, and document decisions. I value solutions that can be understood, measured, and run reliably.
-
----
-
-## 🧭 How I can help
-
-- **Architecture and system evolution** — I define domain and service boundaries, design integrations, and plan a path for legacy: from a monolith to microservices, from .NET Framework to modern .NET. Decisions come with rationale: ADRs, UML, clear documentation.
-- **Backend under load** — I design and ship asynchronous services on C# and ASP.NET Core: queues, caching, concurrency, graceful degradation, and resilience.
-- **Data and integrations** — MS SQL Server and PostgreSQL, REST APIs and RabbitMQ, integration with external systems: delivery services, online cash registers, marketplaces. Reliably, without brittle hacks.
-- **Observability and engineering practices** — Observability first: metrics, monitoring, logs, service health. I set up GitLab CI/CD, Docker, and Kubernetes, and establish code reviews and tech-debt management.
-- **Mentoring and automation** — I help engineers and teams grow through reviews, mentoring, and architecture thinking. I automate routine work with AI agents and custom tools.
-
-## 💬 What we can talk about
-
-- **.NET in production** — ASP.NET Core, WPF/WinForms, migrations from .NET Framework, evolving large solutions.
-- **Architecture without dogma** — DDD, SOLID, service boundaries, architecture reviews, and choosing the right trade-offs rather than a trendy pattern.
-- **Highload** — queues, caches, degradation, fault tolerance, and observability; backed by OTUS Highload Architect (2024) and Yandex Software Architecture (2026).
-- **Data** — SQL Server and PostgreSQL: schemas, queries, performance, migrations.
-- **AI in software engineering** — agents, developer tools, automating the repetitive, VS Code extensions.
-- **Growing as an engineer** — moving into architecture, learning from real cases, and building a team.
-
-## 🤝 Where to invite me
-
-| Format | What I can offer |
-|---|---|
-| 🏢 **Job or project** | Part-time, project-based work, consulting. Remote with time overlap, Moscow region, ready for business trips. |
-| 🔍 **Architecture review and consulting** | I'll review your architecture or a contested decision, find bottlenecks, and suggest options with trade-offs. |
-| 🎓 **Mentoring and training** | One-on-one or for a team: reviews, a growth plan, preparation for architecture challenges and interviews. |
-| 🎤 **Talk, podcast, article** | .NET, architecture, highload, AI tools in engineering: meetups, podcasts, guest lectures, written pieces. |
-| 🧩 **Open source and collaboration** | Developer tools, pet projects, joint development, and exchanging ideas. |
-| 🚀 **Any experiment** | Open to unusual formats: prototypes, research, joint hypotheses, learning, and things not invented yet. |
-
-> **Have a task, an idea, or an unusual offer?** Message me on Telegram — [@ondrya](https://t.me/ondrya). Tell me in a couple of words what you need, and I'll get back to you with how I can help.
-
-## 🛠️ Selected projects
-
-- **[mdexplorer](https://github.com/Ondrya/mdexplorer)** — a VS Code extension that shows a repository as readable Markdown: working navigation, Mermaid and PlantUML in one tab. `TypeScript` · `MIT`
-- **[skills](https://github.com/Ondrya/skills)** — a collection of skills and instructions for AI agents. `Python` · `MIT`
-- **[DayDoneCountdown](https://github.com/Ondrya/DayDoneCountdown)** — a native Windows countdown timer for the workday with an activity log. `C#`
-- **[Archi](https://github.com/Ondrya/Archi)** and `architecture-*` study cases — architecture and coding practices: highload, caching, RAG, security audit.
-
-## 💻 Tech stack
-
-**Backend**
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF%2FWinForms-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-**Data**
-
-![MS SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Integrations and observability**
-
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-0F9D8A?style=flat-square)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-
-**DevOps**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-
-**Approaches:** DDD · SOLID · UML · Observability first
-
-## 📡 Channel and contact
-
-- **DND Telegram channel** — [@dotnetondrya](https://t.me/dotnetondrya): notes on .NET, architecture, and engineering practice.
-- **Direct message** — [@ondrya](https://t.me/ondrya): for questions, offers, or just a chat.
-
-<p align="center">
-  <a href="https://t.me/ondrya"><img src="https://img.shields.io/badge/Telegram-@ondrya-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram @ondrya"></a>
-  <a href="https://t.me/dotnetondrya"><img src="https://img.shields.io/badge/DND%20channel-@dotnetondrya-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram channel DND"></a>
-</p>
-
-<p align="center"><a href="#user-content-russian">↑ Вернуться к русской версии</a></p>
-
-</details>
+<p align="center"><a href="#user-content-english"><kbd>🇬🇧 Back to English ↑</kbd></a></p>
