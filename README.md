@@ -1,4 +1,6 @@
 <a name="russian"></a>
+<br>
+<br>
 
 <p align="right">
   <a href="#user-content-russian"><b>🇷🇺 Русский</b></a> · <a href="#user-content-english">🇬🇧 English</a>
@@ -104,6 +106,8 @@
 ---
 
 <a name="english"></a>
+<br>
+<br>
 
 <p align="right">
   <a href="#user-content-russian">🇷🇺 Русский</a> · <a href="#user-content-english"><b>🇬🇧 English</b></a>
